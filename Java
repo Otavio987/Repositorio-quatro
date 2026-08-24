@@ -1,0 +1,20 @@
+import javax.swing.JOptionPane;
+
+public class AreaTriangulo {
+    public static void main(String[] args) {
+        int quantidade = Integer.parseInt(JOptionPane.showInputDialog("Quantos triângulos deseja calcular?"));
+
+        for (int i = 1; i <= quantidade; i++) {
+            double base = Double.parseDouble(JOptionPane.showInputDialog("Digite a base do " + i + "º triângulo:"));
+            double altura = Double.parseDouble(JOptionPane.showInputDialog("Digite a altura do " + i + "º triângulo:"));
+
+            double area = (base * altura) / 2;
+
+            JOptionPane.showMessageDialog(null,
+                "Triângulo " + i +
+                "\nBase: " + base +
+                "\nAltura: " + altura +
+                "\nÁrea: " + area);
+        }
+    }
+}
